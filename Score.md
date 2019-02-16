@@ -14,4 +14,4 @@ performed on the tests.
 ## Example:
 `The CPU Score generated is 86.`
 
-**86** out of **100 ** is _very high_. It's likely a very strong CPU component.
+**86** out of **100** is _very high_. It's likely a very strong CPU component.
