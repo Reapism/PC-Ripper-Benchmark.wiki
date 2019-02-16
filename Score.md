@@ -9,8 +9,6 @@ performed on the tests.
 
 ***
 
-## 
-
 ## Example:
 `The CPU Score generated is 86.`
 
