@@ -3,7 +3,8 @@ The score algorithm works by looking at all the tests for a certain component
 and doing the following. The tests are running various common data structure
 functions. It's a good test for the simple fact that in every common application,
 they use internally one of these data structures. For example, _computing the digits_
-of **pi** is another good test because its universally the _same algorithm for any language_.
+of **pi** is another good test because its universally the _same algorithm for any language_
+and also a CPU intensive task.
 
 > Note: The score will vary immensely on which type of test you will do in the CPU because
 you will have the option to run a single threaded test, and a multi threaded test.
